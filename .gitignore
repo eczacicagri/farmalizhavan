@@ -8,3 +8,4 @@
 .DS_Store
 Thumbs.db
 !download/Farmaliz_Kurulum_v11.5_HavanHibrit.exe
+!download/*.exe
