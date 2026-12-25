@@ -1,5 +1,5 @@
-# 270 MB kurulum .exe dosyası Git geçmişine değil, GitHub Releases (v11.5.0) üzerine yüklenir!
-*.exe
+# Yalnızca kök klasördeki 100 MB+ dosyaları yoksay; 2 MB WebSetup ve 48 MB doğrulanmış parçalar yayınlanır.
+/*.exe
 *.msi
 *.zip
 *.dmp
@@ -7,3 +7,4 @@
 *.db
 .DS_Store
 Thumbs.db
+!download/Farmaliz_Kurulum_v11.5_HavanHibrit.exe

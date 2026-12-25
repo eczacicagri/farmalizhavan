@@ -534,7 +534,8 @@
 
         <a id="btn-download-exe"
            class="btn-primary"
-           href="https://github.com/eczacicagri/farmalizhavan/releases/latest/download/Farmaliz_Kurulum_v11.5_HavanHibrit.exe">
+           href="download/Farmaliz_Kurulum_v11.5_HavanHibrit.exe"
+           download="Farmaliz_Kurulum_v11.5_HavanHibrit.exe">
           <span>⬇</span>
           <span id="btn-download-label">Farmaliz v11.5 Kurulumunu İndir (.exe)</span>
         </a>
@@ -547,8 +548,8 @@
 
         <div class="dl-meta-grid">
           <div class="dl-meta-item">
-            <div class="k">Dosya Boyutu</div>
-            <div class="v" id="release-size">270.1 MB</div>
+            <div class="k">Kurulum / Paket</div>
+            <div class="v" id="release-size">2.0 MB / 270 MB</div>
           </div>
           <div class="dl-meta-item">
             <div class="k">Sistem</div>
@@ -565,7 +566,7 @@
             <span>SHA-256 Bütünlük Doğrulama Kodu</span>
             <button class="sha-btn" id="btn-copy-sha" type="button">Kopyala</button>
           </div>
-          <div class="sha-code" id="sha-value">6469CEE9A981A4314F5FB47E264FA902419682606F2FF47016A0B9F8DB607D21</div>
+          <div class="sha-code" id="sha-value">E3F633E8E22C7C164CF01B81358BFF4F2D846819CC36E543434C17E03E1AF01E</div>
         </div>
       </div>
     </div>
@@ -700,14 +701,14 @@
 
       var repoUrl = "https://github.com/" + owner + "/" + repo;
       var releasesUrl = repoUrl + "/releases";
-      var fallbackExeUrl = releasesUrl + "/latest/download/Farmaliz_Kurulum_v11.5_HavanHibrit.exe";
+      var directExeUrl = "download/Farmaliz_Kurulum_v11.5_HavanHibrit.exe";
 
       var elRepo = document.getElementById("nav-repo-link");
       var elFootRel = document.getElementById("footer-releases-link");
       var elBtn = document.getElementById("btn-download-exe");
       if (elRepo) elRepo.href = repoUrl;
       if (elFootRel) elFootRel.href = releasesUrl;
-      if (elBtn) elBtn.href = fallbackExeUrl;
+      if (elBtn) elBtn.href = directExeUrl;
 
       // SHA-256 Kopyala butonu
       var copyBtn = document.getElementById("btn-copy-sha");
@@ -723,7 +724,7 @@
         });
       }
 
-      // version.json + GitHub Releases API'den en güncel sürüm & indirme bağlantısını canlı çek
+      // version.json'dan güncel sürüm & SHA-256 bilgisini canlı senkronla
       fetch("version.json", { cache: "no-store" })
         .then(function (r) { return r.ok ? r.json() : null; })
         .then(function (v) {
@@ -733,30 +734,11 @@
             document.getElementById("btn-download-label").textContent = "Farmaliz v" + v.version + " Kurulumunu İndir (.exe)";
           }
           if (v.release_date_tr) document.getElementById("release-date").textContent = v.release_date_tr;
-          if (v.size_mb) document.getElementById("release-size").textContent = v.size_mb + " MB";
+          if (v.size_mb && v.full_package_size_mb) {
+            document.getElementById("release-size").textContent = v.size_mb + " MB / " + Math.round(v.full_package_size_mb) + " MB";
+          }
           if (v.sha256) document.getElementById("sha-value").textContent = v.sha256.toUpperCase();
           if (v.download_url) elBtn.href = v.download_url;
-        })
-        .catch(function () {});
-
-      fetch("https://api.github.com/repos/" + owner + "/" + repo + "/releases/latest")
-        .then(function (r) { return r.ok ? r.json() : null; })
-        .then(function (rel) {
-          if (!rel || !Array.isArray(rel.assets)) return;
-          var exeAsset = rel.assets.find(function (a) {
-            return a.name && a.name.toLowerCase().endsWith(".exe");
-          });
-          if (exeAsset && exeAsset.browser_download_url) {
-            elBtn.href = exeAsset.browser_download_url;
-            if (exeAsset.size) {
-              var mb = (exeAsset.size / (1024 * 1024)).toFixed(1);
-              document.getElementById("release-size").textContent = mb + " MB";
-            }
-          }
-          if (rel.tag_name) {
-            var cleanTag = rel.tag_name.replace(/^v/i, "");
-            document.getElementById("release-version").textContent = "Sürüm v" + cleanTag;
-          }
         })
         .catch(function () {});
     })();
