@@ -1,10 +1,10 @@
-﻿<#
+<#
 .SYNOPSIS
-    farmaizhavan GitHub Pages sitesini ve v11.5.0 kurulum dosyasini GitHub'a yayinlar.
+    farmalizhavan GitHub Pages sitesini ve v11.5.0 kurulum dosyasini GitHub'a yayinlar.
 #>
 param(
     [string]$GitHubUser = "eczacicagri",
-    [string]$RepoName   = "farmaizhavan",
+    [string]$RepoName   = "farmalizhavan",
     [string]$Tag        = "v11.5.0"
 )
 
