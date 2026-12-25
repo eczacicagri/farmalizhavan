@@ -509,7 +509,7 @@
       <div>
         <div class="pill-live">
           <span class="dot-live"></span>
-          <span id="hero-status-text">v11.5.1 Yayında • TRIA Arşivi + Canlı Havan EOS12 Tam Uyumlu</span>
+          <span id="hero-status-text">v11.5.2 Yayında • TRIA Arşivi + Canlı Havan EOS12 Tam Uyumlu</span>
         </div>
         <h1>Eczaneniz İçin <span>Sıfır Kayıplı</span> TRIA &amp; Havan Hibrit Analiz Platformu</h1>
         <p class="lead">
@@ -526,7 +526,7 @@
 
       <div class="dl-card">
         <div class="dl-head">
-          <span class="dl-ver" id="release-version">Sürüm v11.5.1</span>
+          <span class="dl-ver" id="release-version">Sürüm v11.5.2</span>
           <span class="dl-date" id="release-date">25.12.2026</span>
         </div>
         <div class="dl-title">Farmaliz Kurulum Paketi</div>
@@ -534,10 +534,10 @@
 
         <a id="btn-download-exe"
            class="btn-primary"
-           href="download/Farmaliz_Kurulum_v11.5.1_HavanHibrit.exe"
-           download="Farmaliz_Kurulum_v11.5.1_HavanHibrit.exe">
+           href="download/Farmaliz_Kurulum_v11.5.2_HavanHibrit.exe"
+           download="Farmaliz_Kurulum_v11.5.2_HavanHibrit.exe">
           <span>⬇</span>
-          <span id="btn-download-label">Farmaliz v11.5 Kurulumunu İndir (.exe)</span>
+          <span id="btn-download-label">Farmaliz v11.5.2 Kurulumunu İndir (.exe)</span>
         </a>
 
         <a class="btn-secondary"
@@ -566,7 +566,7 @@
             <span>SHA-256 Bütünlük Doğrulama Kodu</span>
             <button class="sha-btn" id="btn-copy-sha" type="button">Kopyala</button>
           </div>
-          <div class="sha-code" id="sha-value">5BB9230D39E0DF621B3BC1A610F05639BEAC29F5ED1C53E8024B7EC8424E441F</div>
+          <div class="sha-code" id="sha-value">1445900B26474AAB3B8205FFEE704619C9C1797A72203B4028D2DFDBA1025022</div>
         </div>
       </div>
     </div>
@@ -644,12 +644,12 @@
 
     <section id="surum-notlari" class="split-grid">
       <div class="panel">
-        <h3>📋 Sürüm Notları — v11.5.1</h3>
+        <h3>📋 Sürüm Notları — v11.5.2</h3>
         <ul class="notes-list" id="release-notes-list">
-          <li><strong>Otomatik Geçiş Tarihi Algılayıcı:</strong> TRIA ve Havan veritabanlarından geçiş günü ve saati (<code>INSERT_DATE</code> / <code>IslemZamani</code>) sıfır tahminle bulunur.</li>
-          <li><strong>Tek Tıkla Hibrit Kurulum Sihirbazı:</strong> Kurulum ekranından 41 TRIA tablo aktarımı, personel/grup/barkod/SGK iskonto eşleştirme ve 14 noktalı mutabakat tek tıkla çalışır.</li>
-          <li><strong>Vektörel A4 Yazdırma Motoru:</strong> Tüm tablo raporlarında harf kaymasını ve sayfa arası satır kesilmesini ortadan kaldıran yeni 300 DPI baskı altyapısı.</li>
-          <li><strong>Canlı Havan Mükerrer Kart &amp; Geçiş Stok Farkı:</strong> Stok tutarları (Maliyet &amp; PSF), yerel not paneli ve renkli profesyonel Excel dışa aktarma.</li>
+          <li><strong>Tek Tıkla Otomatik Güncelleme (Yeni!):</strong> Program açılışında HTTPS + SHA-256 doğrulamalı otomatik sürüm kontrolü yapar; üst bildirim bandından veya sol alttaki <em>🔄 Güncelle</em> butonundan tek tıkla günceller.</li>
+          <li><strong>Otomatik Ağ Keşfi (Havan + TRIA):</strong> Kurulum sihirbazı tüm yerel ağ adaptörlerini paralel tarayarak Havan (<code>6588/1433</code>) ve TRIA (<code>1521/1522</code>) sunucularını otomatik bulup doldurur.</li>
+          <li><strong>Bağımsız Reçete / Alış / Nakit Geçiş Sınırları:</strong> Havan'a önceden aktarılmış eski reçete veya alış kayıtlarını (ör. 01.12 reçete / 15.12 nakit) nakit satış başlangıcından bağımsız algılar, sıfır mükerrer ile birleştirir.</li>
+          <li><strong>Vektörel A4 Yazdırma &amp; 17 Conda/Qt DLL Paketleme:</strong> Temiz Windows bilgisayarlarda sıfır eksik DLL ile açılır; 300 DPI vektörel A4 yatay yazdırma motoru içerir.</li>
           <li><strong>Temiz Ticari Dağıtım:</strong> Hiçbir yerel eczane ayarı, şifre veya veritabanı kalıntısı içermez; kurulum sırasında ODBC Driver 17/18 kontrolü yapar.</li>
         </ul>
       </div>
@@ -667,6 +667,10 @@
         <details>
           <summary>Eski TRIA sunucusu kapandı, sadece .dmp yedek var — yine çalışır mı?</summary>
           <p>Evet. Herhangi bir bilgisayara geçici Oracle XE kurup <code>.dmp</code> yedeğini tek seferlik açın, Farmaliz sihirbazı 41 tabloyu SQL Server'a çektikten sonra Oracle XE'yi tamamen kapatabilirsiniz.</p>
+        </details>
+        <details>
+          <summary>Gelecek güncellemeler otomatik yüklenecek mi?</summary>
+          <p>Evet. <strong>v11.5.2</strong> ve sonrası sürümlerde Farmaliz açıldığında yeni sürümü HTTPS + SHA-256 bütünlük doğrulamasıyla otomatik tespit eder; tek tıkla ayarlarınız ve verileriniz korunarak güncellenip yeniden açılır.</p>
         </details>
         <details>
           <summary>Windows SmartScreen uyarısı çıkarsa ne yapmalıyım?</summary>
@@ -701,7 +705,7 @@
 
       var repoUrl = "https://github.com/" + owner + "/" + repo;
       var releasesUrl = repoUrl + "/releases";
-      var directExeUrl = "download/Farmaliz_Kurulum_v11.5.1_HavanHibrit.exe";
+      var directExeUrl = "download/Farmaliz_Kurulum_v11.5.2_HavanHibrit.exe";
 
       var elRepo = document.getElementById("nav-repo-link");
       var elFootRel = document.getElementById("footer-releases-link");

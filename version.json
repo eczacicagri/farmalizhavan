@@ -1,20 +1,21 @@
 {
   "app": "Farmaliz (BetaPrim) — TRIA & Havan Hibrit",
-  "version": "11.5.1",
+  "version": "11.5.2",
   "release_date": "2026-12-25",
   "release_date_tr": "25.12.2026",
-  "filename": "Farmaliz_Kurulum_v11.5.1_HavanHibrit.exe",
-  "size_bytes": 2114191,
+  "filename": "Farmaliz_Kurulum_v11.5.2_HavanHibrit.exe",
+  "size_bytes": 2114234,
   "size_mb": 2.0,
-  "full_package_size_mb": 275.7,
-  "sha256": "5bb9230d39e0df621b3bc1a610f05639beac29f5ed1c53e8024b7ec8424e441f",
-  "full_package_sha256": "546363d957cc125a9a7d82cf1eaed0e610d63d42adcef6a0fcf4caff91ac4e37",
-  "download_url": "https://eczacicagri.github.io/farmalizhavan/download/Farmaliz_Kurulum_v11.5.1_HavanHibrit.exe",
+  "full_package_size_mb": 275.8,
+  "sha256": "1445900b26474aab3b8205ffee704619c9c1797a72203b4028d2dfdba1025022",
+  "full_package_sha256": "8cf0fc75953bb75bb46c6bf6ae408ac91289edfa517368df9825e32f16f10c0e",
+  "download_url": "https://eczacicagri.github.io/farmalizhavan/download/Farmaliz_Kurulum_v11.5.2_HavanHibrit.exe",
   "odbc_driver_url": "https://go.microsoft.com/fwlink/?linkid=2266337",
   "notes": [
-    "v11.5.1 Düzeltme: Temiz Windows bilgisayarlarda eksik Qt5Widgets / Qt5PrintSupport / libxml2 DLL bağımlılıkları tamamen eklendi.",
-    "Otomatik TRIA -> Havan geçiş tarihi ve saat algılayıcısı.",
-    "Tek tıkla yeni eczane FARMALIZ_HUB hibrit kurulum sihirbazı.",
+    "v11.5.2: Uygulama içi tek tıkla otomatik HTTPS + SHA-256 güncelleme sistemi (açılış bildirimi + sol alt Güncelle butonu) aktif edildi.",
+    "v11.5.2: Kurulum sihirbazında otomatik Havan (6588/1433) + TRIA (1521/1522) çoklu-ağ paralel LAN keşfi eklendi.",
+    "v11.5.2: Havan'a önceden aktarılmış eski reçete/alış tarih aralıklarını nakit başlangıcından bağımsız algılayan sıfır mükerrer sınır motoru eklendi.",
+    "v11.5.1: Temiz Windows bilgisayarlar için tüm 17 Conda/Qt/libxml2 DLL bağımlılıkları eklendi.",
     "300 DPI vektörel tam sayfa A4 yazdırma motoru."
   ]
 }
