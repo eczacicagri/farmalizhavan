@@ -1,21 +1,20 @@
 {
   "app": "Farmaliz (BetaPrim) — TRIA & Havan Hibrit",
-  "version": "11.5.2",
+  "version": "11.5.3",
   "release_date": "2026-12-25",
   "release_date_tr": "25.12.2026",
-  "filename": "Farmaliz_Kurulum_v11.5.2_HavanHibrit.exe",
-  "size_bytes": 2114234,
+  "filename": "Farmaliz_Kurulum_v11.5.3_HavanHibrit.exe",
+  "size_bytes": 2114250,
   "size_mb": 2.0,
   "full_package_size_mb": 275.8,
-  "sha256": "1445900b26474aab3b8205ffee704619c9c1797a72203b4028d2dfdba1025022",
-  "full_package_sha256": "8cf0fc75953bb75bb46c6bf6ae408ac91289edfa517368df9825e32f16f10c0e",
-  "download_url": "https://eczacicagri.github.io/farmalizhavan/download/Farmaliz_Kurulum_v11.5.2_HavanHibrit.exe",
+  "sha256": "6c6bc9872b6549ad73d9216ad9cbdb14a143cf500bb256c640d78ad12e125c74",
+  "full_package_sha256": "44dec460b2e32090f49f57dbe238e30896693228777f6683eba482d111a1d1e0",
+  "download_url": "https://eczacicagri.github.io/farmalizhavan/download/Farmaliz_Kurulum_v11.5.3_HavanHibrit.exe",
   "odbc_driver_url": "https://go.microsoft.com/fwlink/?linkid=2266337",
   "notes": [
-    "v11.5.2: Uygulama içi tek tıkla otomatik HTTPS + SHA-256 güncelleme sistemi (açılış bildirimi + sol alt Güncelle butonu) aktif edildi.",
-    "v11.5.2: Kurulum sihirbazında otomatik Havan (6588/1433) + TRIA (1521/1522) çoklu-ağ paralel LAN keşfi eklendi.",
-    "v11.5.2: Havan'a önceden aktarılmış eski reçete/alış tarih aralıklarını nakit başlangıcından bağımsız algılayan sıfır mükerrer sınır motoru eklendi.",
-    "v11.5.1: Temiz Windows bilgisayarlar için tüm 17 Conda/Qt/libxml2 DLL bağımlılıkları eklendi.",
-    "300 DPI vektörel tam sayfa A4 yazdırma motoru."
+    "v11.5.3: Ayarlar sayfasına ilk sekme olarak '🔌 Veritabanı & ERP (Havan / TRIA)' eklendi; program içinden tek tıkla Havan Hibrit geçişi ve bağlantı sihirbazı açılabilir.",
+    "v11.5.3: Havan ağ keşfine SQL Server Browser (UDP 1434 + dinamik portlar), yerel Registry tarama, sanal adaptör filtreleme ve açık port/ODBC 18 eksikliği tanı raporu eklendi.",
+    "v11.5.3: İlk kurulumda TRIA kurulu olsa bile Havan Hibrit / TRIA seçim sihirbazı açılır; TRIA <-> Havan geçişi program kapanmadan anında aktif olur.",
+    "v11.5.2: Uygulama içi tek tıkla otomatik HTTPS + SHA-256 güncelleme sistemi ve bağımsız reçete/alış/nakit geçiş sınırları."
   ]
 }
