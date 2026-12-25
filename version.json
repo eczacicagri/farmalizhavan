@@ -1,0 +1,18 @@
+{
+  "app": "Farmaliz (BetaPrim) — TRIA & Havan Hibrit",
+  "version": "11.5.0",
+  "release_date": "2026-12-25",
+  "release_date_tr": "25.12.2026",
+  "filename": "Farmaliz_Kurulum_v11.5_HavanHibrit.exe",
+  "size_bytes": 283221961,
+  "size_mb": 270.1,
+  "sha256": "6469cee9a981a4314f5fb47e264fa902419682606f2ff47016a0b9f8db607d21",
+  "download_url": "https://github.com/eczacicagri/farmaizhavan/releases/latest/download/Farmaliz_Kurulum_v11.5_HavanHibrit.exe",
+  "odbc_driver_url": "https://go.microsoft.com/fwlink/?linkid=2266337",
+  "notes": [
+    "Otomatik TRIA -> Havan geçiş tarihi ve saat algılayıcısı eklendi.",
+    "Tek tıkla yeni eczane FARMALIZ_HUB hibrit kurulum sihirbazı eklendi.",
+    "300 DPI vektörel tam sayfa A4 yazdırma motoru eklendi.",
+    "Canlı Havan (EOS12) mükerrer kart ve geçiş günü stok farkı ekranları güncellendi."
+  ]
+}

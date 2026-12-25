@@ -1,0 +1,9 @@
+# 270 MB kurulum .exe dosyası Git geçmişine değil, GitHub Releases (v11.5.0) üzerine yüklenir!
+*.exe
+*.msi
+*.zip
+*.dmp
+*.bak
+*.db
+.DS_Store
+Thumbs.db
