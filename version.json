@@ -1,20 +1,20 @@
 {
   "app": "Farmaliz (BetaPrim) — TRIA & Havan Hibrit",
-  "version": "11.5.0",
+  "version": "11.5.1",
   "release_date": "2026-12-25",
   "release_date_tr": "25.12.2026",
   "filename": "Farmaliz_Kurulum_v11.5_HavanHibrit.exe",
-  "size_bytes": 2114142,
+  "size_bytes": 2114191,
   "size_mb": 2.0,
-  "full_package_size_mb": 270.1,
-  "sha256": "e3f633e8e22c7c164cf01b81358bff4f2d846819cc36e543434c17e03e1af01e",
-  "full_package_sha256": "6469cee9a981a4314f5fb47e264fa902419682606f2ff47016a0b9f8db607d21",
+  "full_package_size_mb": 275.7,
+  "sha256": "5bb9230d39e0df621b3bc1a610f05639beac29f5ed1c53e8024b7ec8424e441f",
+  "full_package_sha256": "546363d957cc125a9a7d82cf1eaed0e610d63d42adcef6a0fcf4caff91ac4e37",
   "download_url": "https://eczacicagri.github.io/farmalizhavan/download/Farmaliz_Kurulum_v11.5_HavanHibrit.exe",
   "odbc_driver_url": "https://go.microsoft.com/fwlink/?linkid=2266337",
   "notes": [
-    "Otomatik TRIA -> Havan geçiş tarihi ve saat algılayıcısı eklendi.",
-    "Tek tıkla yeni eczane FARMALIZ_HUB hibrit kurulum sihirbazı eklendi.",
-    "300 DPI vektörel tam sayfa A4 yazdırma motoru eklendi.",
-    "Canlı Havan (EOS12) mükerrer kart ve geçiş günü stok farkı ekranları güncellendi."
+    "v11.5.1 Düzeltme: Temiz Windows bilgisayarlarda eksik Qt5Widgets / Qt5PrintSupport / libxml2 DLL bağımlılıkları tamamen eklendi.",
+    "Otomatik TRIA -> Havan geçiş tarihi ve saat algılayıcısı.",
+    "Tek tıkla yeni eczane FARMALIZ_HUB hibrit kurulum sihirbazı.",
+    "300 DPI vektörel tam sayfa A4 yazdırma motoru."
   ]
 }
