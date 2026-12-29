@@ -1,0 +1,37 @@
+{
+  "version": "11.5.4",
+  "full_size": 289260123,
+  "full_sha256": "3e19d01e2e7b8b5af727937a850caad709dd34acf843815afe3f2d2aae6eb851",
+  "parts": [
+    {
+      "name": "setup.part01",
+      "size": 50331648,
+      "sha256": "6cd853c4a0eafbfbbd3f17df13bf26a9bf324fc367bd11ab73cc84fb0821da38"
+    },
+    {
+      "name": "setup.part02",
+      "size": 50331648,
+      "sha256": "a18725a6a55726eb299213efc4428fe7288c649dfe56e4ea5ea6f97fbe9df670"
+    },
+    {
+      "name": "setup.part03",
+      "size": 50331648,
+      "sha256": "db2b6fd5f3982bf3ea4ffa52036e71522eab14c7def3b51be2e04ee22a5e3e2d"
+    },
+    {
+      "name": "setup.part04",
+      "size": 50331648,
+      "sha256": "d4378860384ecabfb0c59926c2010b07dfabaf9fa070cd66b078b5bda12f2480"
+    },
+    {
+      "name": "setup.part05",
+      "size": 50331648,
+      "sha256": "38938909e382a53bcc783f78d733326bfe13f4beeb0f8f2ccf5ab2495d30df03"
+    },
+    {
+      "name": "setup.part06",
+      "size": 37601883,
+      "sha256": "d4100e93533bb1dc82a523339cf75f516ba821a40a4228170c1156dce0627685"
+    }
+  ]
+}

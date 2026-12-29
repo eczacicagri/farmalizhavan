@@ -509,7 +509,7 @@
       <div>
         <div class="pill-live">
           <span class="dot-live"></span>
-          <span id="hero-status-text">v11.5.3 Yayında • TRIA Arşivi + Canlı Havan EOS12 Tam Uyumlu</span>
+          <span id="hero-status-text">v11.5.4 Yayında • TRIA Arşivi + Canlı Havan EOS12 Tam Uyumlu</span>
         </div>
         <h1>Eczaneniz İçin <span>Sıfır Kayıplı</span> TRIA &amp; Havan Hibrit Analiz Platformu</h1>
         <p class="lead">
@@ -526,18 +526,18 @@
 
       <div class="dl-card">
         <div class="dl-head">
-          <span class="dl-ver" id="release-version">Sürüm v11.5.3</span>
-          <span class="dl-date" id="release-date">25.12.2026</span>
+          <span class="dl-ver" id="release-version">Sürüm v11.5.4</span>
+          <span class="dl-date" id="release-date">29.12.2026</span>
         </div>
         <div class="dl-title">Farmaliz Kurulum Paketi</div>
         <div class="dl-sub">TRIA (Oracle) • Havan Hibrit • Sadece Havan EOS12</div>
 
         <a id="btn-download-exe"
            class="btn-primary"
-           href="download/Farmaliz_Kurulum_v11.5.3_HavanHibrit.exe"
-           download="Farmaliz_Kurulum_v11.5.3_HavanHibrit.exe">
+           href="download/Farmaliz_Kurulum_v11.5.4_HavanHibrit.exe"
+           download="Farmaliz_Kurulum_v11.5.4_HavanHibrit.exe">
           <span>⬇</span>
-          <span id="btn-download-label">Farmaliz v11.5.3 Kurulumunu İndir (.exe)</span>
+          <span id="btn-download-label">Farmaliz v11.5.4 Kurulumunu İndir (.exe)</span>
         </a>
 
         <a class="btn-secondary"
@@ -566,7 +566,7 @@
             <span>SHA-256 Bütünlük Doğrulama Kodu</span>
             <button class="sha-btn" id="btn-copy-sha" type="button">Kopyala</button>
           </div>
-          <div class="sha-code" id="sha-value">6C6BC9872B6549AD73D9216AD9CBDB14A143CF500BB256C640D78AD12E125C74</div>
+          <div class="sha-code" id="sha-value">9EE433D21044E8BBA49ED0BBAE59A6D00EDDE1B8052E06AF0E6C7BCFEF408352</div>
         </div>
       </div>
     </div>
@@ -644,13 +644,13 @@
 
     <section id="surum-notlari" class="split-grid">
       <div class="panel">
-        <h3>📋 Sürüm Notları — v11.5.3</h3>
+        <h3>📋 Sürüm Notları — v11.5.4</h3>
         <ul class="notes-list" id="release-notes-list">
-          <li><strong>Tek Tıkla Otomatik Güncelleme (Yeni!):</strong> Program açılışında HTTPS + SHA-256 doğrulamalı otomatik sürüm kontrolü yapar; üst bildirim bandından veya sol alttaki <em>🔄 Güncelle</em> butonundan tek tıkla günceller.</li>
-          <li><strong>Otomatik Ağ Keşfi (Havan + TRIA):</strong> Kurulum sihirbazı tüm yerel ağ adaptörlerini paralel tarayarak Havan (<code>6588/1433</code>) ve TRIA (<code>1521/1522</code>) sunucularını otomatik bulup doldurur.</li>
-          <li><strong>Bağımsız Reçete / Alış / Nakit Geçiş Sınırları:</strong> Havan'a önceden aktarılmış eski reçete veya alış kayıtlarını (ör. 01.12 reçete / 15.12 nakit) nakit satış başlangıcından bağımsız algılar, sıfır mükerrer ile birleştirir.</li>
-          <li><strong>Vektörel A4 Yazdırma &amp; 17 Conda/Qt DLL Paketleme:</strong> Temiz Windows bilgisayarlarda sıfır eksik DLL ile açılır; 300 DPI vektörel A4 yatay yazdırma motoru içerir.</li>
-          <li><strong>Temiz Ticari Dağıtım:</strong> Hiçbir yerel eczane ayarı, şifre veya veritabanı kalıntısı içermez; kurulum sırasında ODBC Driver 17/18 kontrolü yapar.</li>
+          <li><strong>İTS ↔ Havan Stok Karşılaştırma &amp; TRIA Karekod Denetimi (Yeni!):</strong> Canlı <code>EOS12</code> İTS stok listesi veya doğrudan <code>.csv/.xlsx</code> dosyasından uyumsuz ilaçları, miadı geçmiş karekodları, açık emanetleri, TRIA satış/sayım çıkışlarını ve tek karekod geçmişini anında döker (5 sekmeli renkli Excel + 300 DPI A4 yatay baskı).</li>
+          <li><strong>Sorunsuz Tek Tıkla Otomatik Güncelleme:</strong> Benzersiz geçici klasör ve temiz çıkış iyileştirmesiyle <code>Errno 13</code> dosya kilidi hataları tamamen ortadan kaldırıldı; tüm eczaneler HTTPS + SHA-256 doğrulamalı tek tıkla güncellenir.</li>
+          <li><strong>Ayarlar'da Veritabanı &amp; ERP Sekmesi + SQL Browser (UDP 1434):</strong> Program içinden Havan Hibrit ↔ TRIA geçişi, dinamik SQL port keşfi ve ODBC Driver 18 durum teşhisi.</li>
+          <li><strong>Bağımsız Reçete / Alış / Nakit Geçiş Sınırları:</strong> Önceden aktarılmış eski reçete/alışları nakit başlangıcından bağımsız algılar, sıfır mükerrer ile birleştirir.</li>
+          <li><strong>Temiz Ticari Dağıtım:</strong> Tüm 17 Conda/Qt DLL gömülü, <code>EOS12</code> %100 salt-okunur, sıfır yerel veri/şifre kalıntısı.</li>
         </ul>
       </div>
 
@@ -670,7 +670,7 @@
         </details>
         <details>
           <summary>Gelecek güncellemeler otomatik yüklenecek mi?</summary>
-          <p>Evet. <strong>v11.5.3</strong> ve sonrası sürümlerde Farmaliz açıldığında yeni sürümü HTTPS + SHA-256 bütünlük doğrulamasıyla otomatik tespit eder; tek tıkla ayarlarınız ve verileriniz korunarak güncellenip yeniden açılır.</p>
+          <p>Evet. <strong>v11.5.4</strong> ve sonrası sürümlerde Farmaliz açıldığında yeni sürümü HTTPS + SHA-256 bütünlük doğrulamasıyla otomatik tespit eder; tek tıkla ayarlarınız ve verileriniz korunarak güncellenip yeniden açılır.</p>
         </details>
         <details>
           <summary>Windows SmartScreen uyarısı çıkarsa ne yapmalıyım?</summary>
@@ -705,7 +705,7 @@
 
       var repoUrl = "https://github.com/" + owner + "/" + repo;
       var releasesUrl = repoUrl + "/releases";
-      var directExeUrl = "download/Farmaliz_Kurulum_v11.5.3_HavanHibrit.exe";
+      var directExeUrl = "download/Farmaliz_Kurulum_v11.5.4_HavanHibrit.exe";
 
       var elRepo = document.getElementById("nav-repo-link");
       var elFootRel = document.getElementById("footer-releases-link");

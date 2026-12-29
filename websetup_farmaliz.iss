@@ -1,15 +1,15 @@
 [Setup]
 AppId={{8E94A2F0-7C1D-4E53-9B2A-FARMALIZWEB115}}
-AppName=Farmaliz (BetaPrim) v11.5.3 Kurulum Yöneticisi
-AppVersion=11.5.3
-AppVerName=Farmaliz (BetaPrim) v11.5.3 — TRIA & Havan Hibrit
+AppName=Farmaliz (BetaPrim) v11.5.4 Kurulum Yöneticisi
+AppVersion=11.5.4
+AppVerName=Farmaliz (BetaPrim) v11.5.4 — TRIA & Havan Hibrit
 AppPublisher=Farmaliz Bilişim
 AppPublisherURL=https://eczacicagri.github.io/farmalizhavan/
 CreateAppDir=no
 Uninstallable=no
 PrivilegesRequired=admin
 OutputDir=download
-OutputBaseFilename=Farmaliz_Kurulum_v11.5.3_HavanHibrit
+OutputBaseFilename=Farmaliz_Kurulum_v11.5.4_HavanHibrit
 SetupIconFile=assets\farmaliz.ico
 Compression=lzma2/normal
 SolidCompression=yes
@@ -22,7 +22,7 @@ DisableReadyMemo=no
 Name: "turkish"; MessagesFile: "compiler:Languages\Turkish.isl"
 
 [Messages]
-WelcomeLabel2=Bu sihirbaz, [name/ver] kurulum paketini (275.8 MB) güvenli HTTPS bağlantısı üzerinden indirip SHA-256 bütünlük doğrulaması yaptıktan sonra kurulumu otomatik başlatacaktır.%n%nAyarlar'da yeni Veritabanı & Havan Bağlantısı sekmesi + SQL Server Browser (UDP 1434) otomatik keşif ve uygulama içi tek tıkla güncelleme içerir.
+WelcomeLabel2=Bu sihirbaz, [name/ver] kurulum paketini (275.9 MB) güvenli HTTPS bağlantısı üzerinden indirip SHA-256 bütünlük doğrulaması yaptıktan sonra kurulumu otomatik başlatacaktır.%n%nİTS ↔ Havan Stok Karşılaştırma, TRIA+Havan Satış & Karekod Denetimi ve sorunsuz tek tıkla otomatik güncelleme içerir.
 ReadyLabel1=Kurulum paketi indirilip doğrulanmaya hazır.
 ButtonInstall=&İndir ve Kur
 
@@ -33,13 +33,13 @@ var
   LaunchedSuccessfully: Boolean;
 
 const
-  BASE_URL = 'https://eczacicagri.github.io/farmalizhavan/pkg/v11.5.3/';
-  FULL_SHA256 = '44dec460b2e32090f49f57dbe238e30896693228777f6683eba482d111a1d1e0';
+  BASE_URL = 'https://eczacicagri.github.io/farmalizhavan/pkg/v11.5.4/';
+  FULL_SHA256 = '3e19d01e2e7b8b5af727937a850caad709dd34acf843815afe3f2d2aae6eb851';
 
 procedure InitializeWizard;
 begin
   DownloadPage := CreateDownloadPage(
-    'Farmaliz v11.5.3 İndiriliyor',
+    'Farmaliz v11.5.4 İndiriliyor',
     'Kurulum paketi güvenli HTTPS üzerinden indiriliyor ve her parça SHA-256 ile doğrulanıyor...',
     nil
   );
@@ -54,7 +54,7 @@ var
 begin
   Result := False;
   TmpDir := ExpandConstant('{tmp}');
-  FullSetupPath := TmpDir + '\Farmaliz_Kurulum_v11.5.3_HavanHibrit_Full.exe';
+  FullSetupPath := TmpDir + '\Farmaliz_Kurulum_v11.5.4_HavanHibrit_Full.exe';
   try
     for I := 1 to 6 do
     begin
@@ -109,12 +109,12 @@ begin
   if CurPageID = wpReady then
   begin
     DownloadPage.Clear;
-    DownloadPage.Add(BASE_URL + 'setup.part01', 'setup.part01', 'd1bc30ed723465168d682fb31005bcf70a65301e81d0de243651128066ce8441');
-    DownloadPage.Add(BASE_URL + 'setup.part02', 'setup.part02', '71683bd4cad61f3dcf9ca81417b5f0163fb7fd0b6d861db7d48e7045558623ab');
-    DownloadPage.Add(BASE_URL + 'setup.part03', 'setup.part03', 'd23c2f1caa6f215c98683a747335cb366656e1475e256683f4bff8a671f14f47');
-    DownloadPage.Add(BASE_URL + 'setup.part04', 'setup.part04', '169b0ed18ed097f6a38d8e96999d3c2ebcb3c71cff2732b3fa77f7a8f1c22298');
-    DownloadPage.Add(BASE_URL + 'setup.part05', 'setup.part05', '2192e3817e4c395312bc14a1c44f3eb794385724f5eb8802298a132589e63459');
-    DownloadPage.Add(BASE_URL + 'setup.part06', 'setup.part06', 'e239d2c2eddda35a72d1dff241055a140dbad185a70dec626500fd4fccb2b782');
+    DownloadPage.Add(BASE_URL + 'setup.part01', 'setup.part01', '6cd853c4a0eafbfbbd3f17df13bf26a9bf324fc367bd11ab73cc84fb0821da38');
+    DownloadPage.Add(BASE_URL + 'setup.part02', 'setup.part02', 'a18725a6a55726eb299213efc4428fe7288c649dfe56e4ea5ea6f97fbe9df670');
+    DownloadPage.Add(BASE_URL + 'setup.part03', 'setup.part03', 'db2b6fd5f3982bf3ea4ffa52036e71522eab14c7def3b51be2e04ee22a5e3e2d');
+    DownloadPage.Add(BASE_URL + 'setup.part04', 'setup.part04', 'd4378860384ecabfb0c59926c2010b07dfabaf9fa070cd66b078b5bda12f2480');
+    DownloadPage.Add(BASE_URL + 'setup.part05', 'setup.part05', '38938909e382a53bcc783f78d733326bfe13f4beeb0f8f2ccf5ab2495d30df03');
+    DownloadPage.Add(BASE_URL + 'setup.part06', 'setup.part06', 'd4100e93533bb1dc82a523339cf75f516ba821a40a4228170c1156dce0627685');
 
     DownloadPage.Show;
     try
