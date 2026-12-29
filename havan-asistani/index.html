@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Havan Yardım Asistanı v1.0 — Banko Personel Masaüstü İndirme Portalı</title>
+  <meta name="description" content="Eczane banko personeli için hafif, güvenli Havan EOS Yardım Asistanı: 186 gerçek Havan menüsü, 135 ekran & buton haritası, Alt+H kısayolu, Ekran Al / Ctrl+V görsel okuma ve TRIA->Havan sözlüğü." />
+  <link rel="icon" type="image/x-icon" href="../assets/farmaliz.ico" />
+  <style>
+    :root {
+      --navy: #0f172a;
+      --navy-2: #1e293b;
+      --indigo: #4f46e5;
+      --blue: #2563eb;
+      --emerald: #059669;
+      --slate-50: #f8fafc;
+      --slate-100: #f1f5f9;
+      --slate-200: #e2e8f0;
+      --slate-600: #475569;
+      --slate-700: #334155;
+      --white: #ffffff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif;
+      background: var(--slate-100);
+      color: var(--navy);
+      line-height: 1.6;
+    }
+    a { color: var(--blue); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .topbar {
+      background: rgba(15, 23, 42, 0.96);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      position: sticky; top: 0; z-index: 50;
+    }
+    .topbar-inner {
+      max-width: 1100px; margin: 0 auto; padding: 12px 24px;
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    }
+    .brand {
+      display: flex; align-items: center; gap: 11px;
+      color: #fff; font-weight: 800; font-size: 17px;
+    }
+    .brand img {
+      width: 34px; height: 34px; border-radius: 8px; background: #fff; padding: 2px;
+    }
+    .brand-tag {
+      font-size: 11px; font-weight: 700; padding: 3px 9px; border-radius: 999px;
+      background: rgba(99, 102, 241, 0.25); color: #c7d2fe; border: 1px solid rgba(199, 210, 254, 0.35);
+    }
+    .nav-links { display: flex; gap: 18px; font-size: 13.5px; font-weight: 600; }
+    .nav-links a { color: #cbd5e1; }
+    .nav-links a:hover { color: #fff; text-decoration: none; }
+
+    .hero {
+      background: radial-gradient(circle at 82% 18%, rgba(79, 70, 229, 0.38), transparent 46%),
+                  radial-gradient(circle at 12% 85%, rgba(16, 185, 129, 0.22), transparent 44%),
+                  linear-gradient(135deg, #0b1224 0%, #0f172a 55%, #1e1b4b 100%);
+      color: #fff; padding: 52px 24px 66px;
+    }
+    .hero-inner {
+      max-width: 1100px; margin: 0 auto;
+      display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 36px; align-items: center;
+    }
+    .pill-live {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 6px 13px; border-radius: 999px;
+      background: rgba(16, 185, 129, 0.16); border: 1px solid rgba(52, 211, 153, 0.35);
+      color: #6ee7b7; font-size: 12px; font-weight: 700; margin-bottom: 16px;
+    }
+    .dot-live {
+      width: 8px; height: 8px; border-radius: 50%; background: #10b981;
+      box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.28);
+    }
+    .hero h1 {
+      font-size: 36px; line-height: 1.18; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 14px;
+    }
+    .hero h1 span { color: #818cf8; }
+    .hero p.lead { font-size: 15.5px; color: #cbd5e1; margin-bottom: 22px; max-width: 560px; }
+    .trust-row { display: flex; flex-wrap: wrap; gap: 9px; }
+    .trust-chip {
+      background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.14);
+      color: #e2e8f0; font-size: 12px; font-weight: 600; padding: 6px 11px; border-radius: 8px;
+    }
+
+    .dl-card {
+      background: #fff; color: var(--navy); border-radius: 16px; padding: 26px;
+      box-shadow: 0 25px 55px -12px rgba(2, 6, 23, 0.55);
+    }
+    .dl-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+    .dl-ver {
+      font-size: 12px; font-weight: 800; padding: 4px 10px; border-radius: 999px;
+      background: #e0e7ff; color: #3730a3;
+    }
+    .dl-date { font-size: 12px; color: var(--slate-600); font-weight: 600; }
+    .dl-title { font-size: 19px; font-weight: 800; margin-bottom: 4px; }
+    .dl-sub { font-size: 13px; color: var(--slate-600); margin-bottom: 18px; }
+    .btn-primary {
+      display: flex; align-items: center; justify-content: center; gap: 10px;
+      width: 100%; padding: 15px 18px; border-radius: 11px;
+      background: linear-gradient(135deg, #4f46e5 0%, #2563eb 100%);
+      color: #fff; font-size: 15.5px; font-weight: 800; border: none; cursor: pointer;
+      box-shadow: 0 10px 22px -6px rgba(79, 70, 229, 0.5);
+      transition: transform 0.14s ease, box-shadow 0.14s ease;
+    }
+    .btn-primary:hover { transform: translateY(-1px); text-decoration: none; box-shadow: 0 14px 26px -6px rgba(79, 70, 229, 0.6); }
+    .dl-meta-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 16px;
+    }
+    .dl-meta-item {
+      background: var(--slate-50); border: 1px solid var(--slate-200);
+      border-radius: 9px; padding: 9px 10px; text-align: center;
+    }
+    .dl-meta-item .k { font-size: 10.5px; color: var(--slate-600); font-weight: 700; text-transform: uppercase; }
+    .dl-meta-item .v { font-size: 13px; font-weight: 800; color: var(--navy); margin-top: 2px; }
+    .sha-box {
+      margin-top: 14px; background: var(--slate-50); border: 1px solid var(--slate-200);
+      border-radius: 9px; padding: 10px 12px;
+    }
+    .sha-top { display: flex; justify-content: space-between; align-items: center; font-size: 11px; color: var(--slate-600); font-weight: 700; margin-bottom: 4px; }
+    .sha-btn {
+      background: #fff; border: 1px solid var(--slate-200); border-radius: 5px;
+      padding: 2px 8px; font-size: 11px; font-weight: 700; cursor: pointer; color: var(--navy);
+    }
+    .sha-code { font-family: Consolas, monospace; font-size: 10.5px; color: var(--slate-700); word-break: break-all; }
+
+    .container { max-width: 1100px; margin: 0 auto; padding: 44px 24px 60px; }
+    .section-head { margin-bottom: 22px; }
+    .section-head h2 { font-size: 24px; font-weight: 800; margin-bottom: 4px; }
+    .section-head p { color: var(--slate-600); font-size: 14px; }
+
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 42px; }
+    .card {
+      background: #fff; border: 1px solid var(--slate-200); border-radius: 14px; padding: 22px;
+      box-shadow: 0 4px 16px -4px rgba(15, 23, 42, 0.07);
+    }
+    .step-num {
+      width: 30px; height: 30px; border-radius: 9px; background: #e0e7ff; color: #3730a3;
+      display: inline-flex; align-items: center; justify-content: center; font-weight: 900; margin-bottom: 10px;
+    }
+    .card h3 { font-size: 15.5px; font-weight: 800; margin-bottom: 6px; }
+    .card p { font-size: 13.5px; color: var(--slate-600); }
+    .badge {
+      display: inline-block; font-size: 11px; font-weight: 800; padding: 3px 8px; border-radius: 6px;
+      margin-bottom: 8px; background: #eef2ff; color: #3730a3;
+    }
+    .b-green { background: #d1fae5; color: #065f46; }
+    .b-amber { background: #fef3c7; color: #92400e; }
+    code {
+      background: #eef2ff; color: #3730a3; padding: 1px 5px; border-radius: 4px;
+      font-family: Consolas, monospace; font-size: 12.5px; font-weight: 700;
+    }
+
+    footer { background: var(--navy); color: #94a3b8; padding: 22px 24px; font-size: 12.5px; }
+    .footer-inner { max-width: 1100px; margin: 0 auto; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+    footer a { color: #cbd5e1; }
+
+    @media (max-width: 880px) {
+      .hero-inner, .grid-3 { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <img src="../assets/farmaliz-logo.png" alt="Farmaliz Logo" />
+        <span>Havan Yardım Asistanı</span>
+        <span class="brand-tag">Banko Masaüstü v1.0</span>
+      </div>
+      <nav class="nav-links">
+        <a href="#kurulum">Kurulum</a>
+        <a href="#ozellikler">Özellikler</a>
+        <a href="../">← Farmaliz Ana Portal</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <div class="pill-live">
+          <span class="dot-live"></span>
+          <span>v1.0 Yayında • Banko Personeli İçin Sıfır Veritabanı Erişimli Masaüstü Asistanı</span>
+        </div>
+        <h1>Havan'da Takıldığın An <span>Alt+H</span>'ye Bas, Saniyeler İçinde Cevabını Al</h1>
+        <p class="lead">
+          Canlı Havan <strong>EOS12</strong> arayüzünün <strong>186 gerçek menüsü</strong>, <strong>135 ekran &amp; buton/sağ-tık haritası</strong> ve
+          <strong>TRIA → Havan</strong> geçiş sözlüğüyle eğitilmiş akıllı banko asistanı. Ekran görüntüsünü <strong>Ctrl+V</strong> veya
+          <strong>📷 Ekran Al</strong> ile yapıştırın, tıklamanız gereken butonu anında söylesin.
+        </p>
+        <div class="trust-row">
+          <span class="trust-chip">⌨️ Global Alt+H Kısayolu</span>
+          <span class="trust-chip">📷 Ekran Al &amp; Ctrl+V Okuma</span>
+          <span class="trust-chip">🔒 Sıfır DB / Ciro / Hasta Verisi</span>
+          <span class="trust-chip">📝 Eczaneye Özel Kurallar</span>
+        </div>
+      </div>
+
+      <div class="dl-card">
+        <div class="dl-head">
+          <span class="dl-ver">Sürüm v1.0</span>
+          <span class="dl-date">29.12.2026</span>
+        </div>
+        <div class="dl-title">Havan Yardım Asistanı Kurulumu</div>
+        <div class="dl-sub">Banko / Kalfa / Eczacı Masaüstü Uygulaması (Windows 10/11)</div>
+
+        <a class="btn-primary"
+           href="Havan_Asistani_Kurulum_v1.0.exe"
+           download="Havan_Asistani_Kurulum_v1.0.exe">
+          <span>⬇</span>
+          <span>Havan Asistanı v1.0 İndir (.exe — 36.4 MB)</span>
+        </a>
+
+        <div class="dl-meta-grid">
+          <div class="dl-meta-item">
+            <div class="k">Boyut</div>
+            <div class="v">36.4 MB</div>
+          </div>
+          <div class="dl-meta-item">
+            <div class="k">Yönetici İzni</div>
+            <div class="v">Gerekmez</div>
+          </div>
+          <div class="dl-meta-item">
+            <div class="k">Veritabanı</div>
+            <div class="v">Sıfır Erişim</div>
+          </div>
+        </div>
+
+        <div class="sha-box">
+          <div class="sha-top">
+            <span>SHA-256 Bütünlük Kodu</span>
+            <button class="sha-btn" id="btn-copy-sha" type="button">Kopyala</button>
+          </div>
+          <div class="sha-code" id="sha-value">9CB8C4E59532D78CE1B16C466147F72BB14B5F5D250B059048E33B9E8271D337</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="container">
+    <section id="kurulum">
+      <div class="section-head">
+        <h2>Banko Bilgisayarlarına 3 Adımda Kurulum</h2>
+        <p>Yönetici şifresi istemez; doğrudan kullanıcının yerel klasörüne kurulur ve sistem tepsisinde hazır bekler.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <div class="step-num">1</div>
+          <h3>İndir ve Kur (10 Saniye)</h3>
+          <p>Yukarıdan <strong>Havan_Asistani_Kurulum_v1.0.exe</strong> dosyasını indirip çalıştırın. Masaüstüne kısayol ve Windows açılışında otomatik başlatma eklenir.</p>
+        </div>
+        <div class="card">
+          <div class="step-num">2</div>
+          <h3>⚙️ Ayarlar'dan API Anahtarı</h3>
+          <p>Uygulama açılınca sağ üstten <strong>⚙️ Ayarlar</strong>'a girip eczanenizin Gemini API anahtarını girin (anahtar girilmezse bile yerel Havan bilgi bankasıyla çevrimdışı çalışır).</p>
+        </div>
+        <div class="card">
+          <div class="step-num">3</div>
+          <h3>Tek Klasörden Tüm Bankolar</h3>
+          <p>İsteğe bağlı olarak <strong>LAN Ortak Klasör</strong> (ör. <code>\\ANA-PC\HavanAsistan</code>) tanımlarsanız, eczacının yazdığı tüm <strong>📝 Eczane Kuralları</strong> ve API anahtarı tüm bankolarda anında senkronize olur.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="ozellikler">
+      <div class="section-head">
+        <h2>Neden Banko Personeli Çok Sever?</h2>
+        <p>Havan EOS kullanırken sık sorulan her işlem için menü uydurmayan, gerçek arayüz haritasına dayalı rehber.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <span class="badge">GERÇEK HAVAN HARİTASI</span>
+          <h3>186 Menü + 135 Ekran &amp; Sağ Tık</h3>
+          <p><em>"İki ürün kartını nasıl birleştiririm?"</em>, <em>"Emanet nerede?"</em>, <em>"İTS deaktivasyonu nasıl yapılır?"</em> gibi sorularda tam menü yolunu, buton/sağ-tık adını ve Eczacı yetki notunu verir.</p>
+        </div>
+        <div class="card">
+          <span class="badge b-green">GÖRSEL OKUMA (VİSİON)</span>
+          <h3>📷 Ekran Al &amp; Ctrl+V Desteği</h3>
+          <p>Personel takıldığı Havan penceresini veya hata uyarısını tek tıkla yakalayıp sorabilir. Asistan görseli okur ve doğrudan o ekranda tıklanacak alanı tarif eder.</p>
+        </div>
+        <div class="card">
+          <span class="badge b-amber">GÜVENLİK &amp; KVKK</span>
+          <h3>%100 İzole &amp; Şifre/Ciro Yok</h3>
+          <p>Uygulama veritabanına bağlanmaz; ciro, kârlılık veya hasta kaydı görmez. Sohbette yanlışlıkla yazılan 11 haneli TC/telefon numaralarını gönderim öncesi otomatik maskeler.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div><strong>Havan Yardım Asistanı v1.0</strong> • Farmaliz Bilişim</div>
+      <div>
+        <a href="../">Farmaliz (BetaPrim) Ana İndirme Portalı</a>
+        &nbsp;•&nbsp;
+        <a href="https://github.com/eczacicagri/farmalizhavan" target="_blank" rel="noopener">GitHub Deposu</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.getElementById("btn-copy-sha");
+      if (btn) {
+        btn.addEventListener("click", function () {
+          var txt = (document.getElementById("sha-value").textContent || "").trim();
+          if (navigator.clipboard && txt) {
+            navigator.clipboard.writeText(txt).then(function () {
+              btn.textContent = "Kopyalandı ✓";
+              setTimeout(function () { btn.textContent = "Kopyala"; }, 1800);
+            });
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
