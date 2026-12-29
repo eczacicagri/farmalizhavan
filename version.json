@@ -1,20 +1,20 @@
 {
   "app": "Farmaliz (BetaPrim) — TRIA & Havan Hibrit",
-  "version": "11.5.4",
+  "version": "11.5.5",
   "release_date": "2026-12-29",
   "release_date_tr": "29.12.2026",
-  "filename": "Farmaliz_Kurulum_v11.5.4_HavanHibrit.exe",
-  "size_bytes": 2114242,
+  "filename": "Farmaliz_Kurulum_v11.5.5_HavanHibrit.exe",
+  "size_bytes": 2114264,
   "size_mb": 2.0,
-  "full_package_size_mb": 275.9,
-  "sha256": "9ee433d21044e8bba49ed0bbae59a6d00edde1b8052e06af0e6c7bcfef408352",
-  "full_package_sha256": "3e19d01e2e7b8b5af727937a850caad709dd34acf843815afe3f2d2aae6eb851",
-  "download_url": "https://eczacicagri.github.io/farmalizhavan/download/Farmaliz_Kurulum_v11.5.4_HavanHibrit.exe",
+  "full_package_size_mb": 276.1,
+  "sha256": "2bcf47956f850f421ee76ab7e26202142511cbeb03fbcf38d85bced208055030",
+  "full_package_sha256": "7bf5133ebfc23fea215217e2bf19695ec2a2d6f5dd441781fc1465c576e0e9f0",
+  "download_url": "https://eczacicagri.github.io/farmalizhavan/download/Farmaliz_Kurulum_v11.5.5_HavanHibrit.exe",
   "odbc_driver_url": "https://go.microsoft.com/fwlink/?linkid=2266337",
   "notes": [
-    "v11.5.4: Yeni 'İTS ↔ Havan Stok Karşılaştırma' modülü eklendi — canlı EOS12 İTS listesi veya .csv/.xlsx dosyasından uyumsuz ilaçlar, miadı geçmiş karekodlar, açık emanetler, 5 sekmeli renkli Excel ve A4 yatay baskı.",
-    "v11.5.4: 'TRIA+Havan Satış & Karekod Denetimi' ve 'Tek Karekod Geçmişi Sorgulama' eklendi — İTS fazla ilaçların TRIA satış, sayım çıkışı ve Havan emanet/takas geçmişini anında ortaya çıkarır.",
-    "v11.5.4: Otomatik güncellemede benzersiz geçici klasör + temiz çıkış iyileştirmesiyle Errno 13 dosya kilidi ve Program Files yazma hataları kalıcı olarak giderildi.",
-    "v11.5.3: Ayarlar'da 'Veritabanı & ERP (Havan / TRIA)' sekmesi, SQL Server Browser (UDP 1434) otomatik keşif ve ODBC 18 teşhisi."
+    "v11.5.5: Uzak/diğer eczane PC'lerinde İTS ↔ Havan Uyumsuzluk düzeltmesi — Oracle 1521 port çakışması giderildi, Havan EOS DB otomatik keşfi eklendi ve İTS CSV henüz yüklenmemiş eczanelerde otomatik Havan Aktif Karekod ↔ Kart Stoğu yedeği devreye alındı.",
+    "v11.5.5: Medula SUT Denetim Radarı canlı Havan EOS12 reçete ve rapor akışına (Recete, ReceteDetay, ICD-10, Uyarı Kodları, ReceteRaporEsleme, RaporKontrolSonuc) tam entegre edildi.",
+    "v11.5.5: Sabah 09:00 & Akşam 19:30 Canlı Havan EOS12 Eczacı Brifingi (ciro, kasa, emanet, veresiye, gün içi SUT risk, yaklaşan miad, tükenen hızlı stok) + otomatik Telegram Bot & WhatsApp gönderimi eklendi.",
+    "v11.5.5: Yeni '🤖 Havan Yardım Asistanı' modülü eklendi — 186 gerçek Havan menüsü, 135 ekran/buton haritası, interaktif ekran kırpma (Vision) ve eczaneye özel kurallar."
   ]
 }
